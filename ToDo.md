@@ -1,17 +1,17 @@
-# Robert
-### Finish NewExpense
-### Clean up Expense List
+### Robert
+- Finish NewExpense
+- Clean up Expense List
 
 
-# Ryan
-### Add in Java BigDecimal for prices
-### Double check the Math in ParseHelper
-### Clean up Grocery List
+### Ryan
+- Add in Java BigDecimal for prices
+- Double check the Math in ParseHelper
+- Clean up Grocery List
 
-# John
-### Make Expense List Mirror Grocery List
-### Finish Users
-### Add Login
+### John
+- Make Expense List Mirror Grocery List
+- Finish Users
+- Add Login
 
-# All
-### Comment and Documentation for all java files
+### All
+- Comment and Documentation for all java files
