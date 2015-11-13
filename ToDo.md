@@ -2,6 +2,7 @@
 - Finish NewExpense
 - Clean up Expense List
 - Check for update problems with groceries
+- Date picker
 
 
 ### Ryan
