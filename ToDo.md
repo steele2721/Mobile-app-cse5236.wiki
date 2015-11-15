@@ -12,7 +12,7 @@
 - individual item summary / update (Expense and Grocery)
 
 ### John
-- Make Expense List Mirror Grocery List
+- (Done)Make Expense List Mirror Grocery List
 - Finish Users
 - Add Login
 
