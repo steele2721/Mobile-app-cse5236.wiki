@@ -12,9 +12,9 @@
 - individual item summary / update (Expense and Grocery)
 
 ### John
-- (Done)Make Expense List Mirror Grocery List
+- (Done) Make Expense List Mirror Grocery List
 - Finish Users
-- Add Login
+- (Done) Add Login
 
 ### All
 - Comment and Documentation for all java files
