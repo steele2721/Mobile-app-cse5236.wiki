@@ -13,8 +13,9 @@
 
 ### John
 - (Done) Make Expense List Mirror Grocery List
-- Finish Users
+- (Done) Finish Users
 - (Done) Add Login
+- individual item summary / update (Expense and Grocery)
 
 ### All
 - Comment and Documentation for all java files
