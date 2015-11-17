@@ -1,6 +1,6 @@
 ### Robert
 - Finish NewExpense
-- (Done) Clean up Expense List
+- ~~Clean up Expense List~~
 - Check for update problems with groceries
 - Date picker
 
@@ -12,9 +12,9 @@
 - individual item summary / update (Expense and Grocery)
 
 ### John
-- (Done) Make Expense List Mirror Grocery List
-- (Done) Finish Users
-- (Done) Add Login
+- ~~Make Expense List Mirror Grocery List~~
+- ~~Finish Users~~
+- ~~Add Login~~
 - individual item summary / update (Expense and Grocery)
 
 ### All
