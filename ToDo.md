@@ -18,5 +18,5 @@
 - individual item summary / update (Expense and Grocery)
 
 ### All
-- Comment and Documentation for all java files
+- Comment and Documentation for all java files<br>
      This is done for the Helper classes, minus the adapter helpers.
