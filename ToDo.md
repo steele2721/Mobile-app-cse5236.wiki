@@ -10,6 +10,7 @@
 - Double check the Math in ParseHelper
 - ~~Clean up Grocery List~~ 
 - individual item summary / update (Expense and Grocery)
+- Add checkbox functionality to grocery list
 
 ### John
 - ~~Make Expense List Mirror Grocery List~~
