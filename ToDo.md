@@ -1,6 +1,6 @@
 ### Robert
 - Finish NewExpense
-- Clean up Expense List
+- (Done) Clean up Expense List
 - Check for update problems with groceries
 - Date picker
 
@@ -19,3 +19,4 @@
 
 ### All
 - Comment and Documentation for all java files
+     This is done for the Helper classes, minus the adapter helpers.
